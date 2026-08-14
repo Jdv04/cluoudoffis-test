@@ -1,0 +1,28 @@
+# Ignore core and vendor dependencies managed by Composer
+/vendor/
+/web/core/
+
+# Ignore contributed extensions (modules, themes, profiles)
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+
+# Ignore user-uploaded public, private, and temporary files
+/web/sites/*/files/
+/web/sites/*/private/
+/web/sites/*/translations/
+
+# Ignore site-specific configuration and sensitive credentials
+/web/sites/*/*settings*.php
+/web/sites/*/*services*.yml
+!/web/sites/development.services.yml
+!/web/sites/example.settings.local.php
+
+# Ignore development tools and local environment files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.ddev/
+.env
+.env.local
